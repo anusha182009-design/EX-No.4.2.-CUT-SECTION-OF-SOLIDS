@@ -78,6 +78,7 @@ SKETCH:
 
  
 RESULT: 
+
 Thus, the cut section for solid model is created.
  
  
